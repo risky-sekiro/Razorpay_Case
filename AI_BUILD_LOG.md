@@ -33,7 +33,7 @@ I used one long working chat with a self-built case-solving agent that set the o
 
 **The output:** Look Back, a finished prototype, note and deck. It reported which past offers had brought extra sales.
 
-**Why I rejected it:** it was almost a dashboard. It told the merchant what went wrong after the sale, when the money was already spent.
+**Why I rejected it:** it did not solve the exact pain point in real time. It was mostly backward looking.
 
 **What I did:** I went back to the problem and rewrote it around live offers.
 
