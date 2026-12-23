@@ -73,7 +73,6 @@ There was one more step in between. I also dropped Offer Planner, a tested tool 
 **Known limits and risks**
 
 - I have not yet interviewed an offers lead. The problem rests on public evidence and my own judgment.
-- The chain, brands, banks and all sales figures are made up. The ₹18.3 lakh result shows how the product works. It does not predict real profit.
 - Some figures were read through news coverage or summaries, not the original reports.
 - I found no public way for software to change live Razorpay offers. A real version needs Razorpay's support.
 - A real agent could misread the cause when there is little data. The design makes it wait, ask before big changes, and check its own work the next day.
