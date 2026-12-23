@@ -12,8 +12,6 @@ By Rishiraj Ray. Track 1: Recover and Grow with AI.
 | Claude's web search, code and browser tools | Reading public sources, building the prototype, filming it for the video |
 | Whisper (speech to text) | Checking my recorded voice against the script |
 
-No AI runs inside the prototype. Its agent is simulated, and the architecture is a design.
-
 ## 2. How I worked with it
 
 I used one long working chat with a case-solving skill that set the order: research, options, my choice, then build. My course notes on agentic AI guided the architecture.
