@@ -14,7 +14,7 @@ By Rishiraj Ray. Track 1: Recover and Grow with AI.
 
 ## 2. How I worked with it
 
-I used one long working chat with a case-solving skill that set the order: research, options, my choice, then build. My course notes on agentic AI guided the architecture.
+I used one long working chat with a self-built case-solving agent that set the order: research, options, my choice, then build. My course notes on agentic AI guided the architecture.
 
 **My loop at each stage:** ask for options, test them against evidence, choose one, build it, then keep it or drop it.
 
