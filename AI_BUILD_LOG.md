@@ -54,8 +54,6 @@ There was one more step in between. I also dropped Offer Planner, a tested tool 
 | Product | Offered features and checked what is possible | An agent that finds the cause and acts daily |
 | Priority score | Suggested effort 6 and confidence 50% | Changed them to 4 and 70%. This is my judgment, and a pilot would test it. |
 | Prototype | Wrote all the code and sample data | Set the look, asked for a rebuild when it was clunky, and added the Simulate and Architecture walkthroughs |
-| Product note | Drafted and trimmed it | Edited it, chose the metrics, and rejected evidence that rested on one company |
-| Video | Filmed the prototype and added captions and music | Recorded the voice, and asked for more time on the problem |
 
 ## 5. Mistakes, checks and limits
 
