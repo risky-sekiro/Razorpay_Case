@@ -407,7 +407,7 @@ const TOUR=[
 let tr=null;const calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
 const tStart=()=>{S=fresh();L=freshLive();render()};
 document.body.insertAdjacentHTML("beforeend",`<div id="tblk" hidden></div><div id="tring" hidden></div><section id="tcard" role="dialog" aria-label="Guided simulation" hidden><div class="tb"><i></i></div><div class="th"><span id="tn"></span><button data-t="exit" aria-label="Exit simulation">${icon("x",16)}</button></div><h2 id="tt"></h2><p id="ts" aria-live="polite"></p><div class="tf"><button class="btn sec sm" data-t="back">Back</button><button class="btn sec sm" data-t="pause"></button><span></span><button class="btn pri sm" data-t="next"></button></div></section>`);
-$("#sim").insertAdjacentHTML("afterend",`<div id="coach" role="note"><b>New here? Start with this.</b><p>Watch a sale play out, with each step explained. Takes under two minutes.</p><p>Or open Architecture to see how the AI behind it would work.</p><button data-t="hide">Got it</button></div>`);
+$("#sim").insertAdjacentHTML("afterend",`<div id="coach" role="note"><b>New here? Start with this.</b><p>See a sale explained step by step. Or open Architecture to see the AI.</p><button data-t="hide">Got it</button></div>`);
 function tShow(){const s=TOUR[tr.i],el=s.on();tr.el=s.on;const txt=typeof s.s==="function"?s.s():s.s;$("#tn").textContent=`Step ${tr.i+1} of ${TOUR.length}`;$("#tt").textContent=s.t;$("#ts").textContent=txt;tr.need=Math.max(5200,1800+txt.split(" ").length*330);tr.left=tr.need;tBtns();
  if(el){const m=el.closest(".db")||$("#main"),r=el.getBoundingClientRect(),b=m.getBoundingClientRect(),room=innerHeight-$("#tcard").offsetHeight-40-b.top;m.scrollBy({top:r.top-b.top-Math.max(16,(room-r.height)/2),behavior:calm?"auto":"smooth"})}}
 function tBtns(){const e=tr.i===TOUR.length-1;$("[data-t=back]").disabled=!tr.i;$("[data-t=pause]").textContent=e?"Replay":tr.paused?"Play":"Pause";$("[data-t=next]").textContent=e?"Try it yourself":"Next"}
@@ -420,7 +420,7 @@ function tTick(n){if(!tr)return;const dt=Math.min(100,n-tr.last);tr.last=n;const
  if(!tr.paused&&!tr.busy&&tr.i<TOUR.length-1&&!document.hidden){tr.left-=dt;if(tr.left<=0)tStep(tr.i+1,true)}
  $(".tb i").style.width=100*(tr.i+(tr.busy||!tr.need?0:1-tr.left/tr.need)*(tr.i<TOUR.length-1))/(TOUR.length-1)+"%";requestAnimationFrame(tTick)}
 function coachOff(){$("#coach")?.remove();$("#sim").classList.remove("glow")}
-document.addEventListener("click",ev=>{const b=ev.target.closest("[data-t]");if(!b){if(!ev.target.closest("#coach"))coachOff();return}const k=b.dataset.t;
+document.addEventListener("click",ev=>{const b=ev.target.closest("[data-t]");if(!b){coachOff();return}const k=b.dataset.t;
  if(k==="start")tOpen();else if(k==="hide")coachOff();else if(!tr)return;else if(k==="exit")tExit();else if(k==="back")tGo(tr.i-1);
  else if(k==="pause"){if(tr.i===TOUR.length-1)tGo(0);else{tr.paused=!tr.paused;tBtns()}}
  else if(k==="next"&&!tr.busy){if(tr.i===TOUR.length-1)tExit();else tStep(tr.i+1,true)}});
