@@ -30,4 +30,4 @@ Offer Agent helps the offers lead at a large electronics chain protect her sale 
 
 ## Tools used
 
-The prototype is one HTML file with no outside requests. I built it with Claude. The look uses design values from Razorpay's open-source Blade design system.
+The prototype is one HTML file with no outside requests. I built it with Claude. The [AI build log](AI_BUILD_LOG.md) shows how, and what I decided myself. The look uses design values from Razorpay's open-source Blade design system.
