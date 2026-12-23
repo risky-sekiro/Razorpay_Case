@@ -77,4 +77,4 @@ There was one more step in between. I also dropped Offer Planner, a tested tool 
 - I found no public way for software to change live Razorpay offers. A real version needs Razorpay's support.
 - A real agent could misread the cause when there is little data. The design makes it wait, ask before big changes, and check its own work the next day.
 
-I used only public information and made-up data. I had no access to any merchant account.
+I used only public information and sample data. I had no access to any merchant account.
