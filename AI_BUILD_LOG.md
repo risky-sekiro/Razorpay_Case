@@ -43,7 +43,7 @@ I used one long working chat with a self-built case-solving agent that set the o
 | What it gives | A report | A cause and a fix |
 | Who does the work | The merchant | The agent, inside her limits |
 
-There was one more step in between. I also dropped Offer Planner, a tested tool for planning before a sale, because its impact was not high enough. Its offer calendar and true cost now support Offer Agent.
+There was one more step in between. I also dropped Offer Planner, a tested tool for planning before a sale, because its impact was not high enough.
 
 ## 4. What AI did and what I decided
 
