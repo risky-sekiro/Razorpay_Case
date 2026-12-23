@@ -8,7 +8,7 @@ By Rishiraj Ray. Track 1: Recover and Grow with AI.
 
 | Tool | Used for |
 | --- | --- |
-| Claude Opus 5.6 (Anthropic), in the Claude app | Research, options, sample data, code, drafts and testing |
+| Claude Opus 5.6 (Anthropic), in the Claude app | Research, options, sample data, code and drafts |
 | Claude's web search, code and browser tools | Reading public sources, building the prototype, filming it for the video |
 | Whisper (speech to text) | Checking my recorded voice against the script |
 
