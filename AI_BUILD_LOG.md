@@ -72,6 +72,7 @@ There was one more step in between. I also dropped Offer Planner, a tested tool 
 
 **Known limits and risks**
 
+- The prototype's AI is simulated.
 - I have not yet interviewed an offers lead. The problem rests on public evidence and my own judgment.
 - Some figures were read through news coverage or summaries, not the original reports.
 - I found no public way for software to change live Razorpay offers. A real version needs Razorpay's support.
